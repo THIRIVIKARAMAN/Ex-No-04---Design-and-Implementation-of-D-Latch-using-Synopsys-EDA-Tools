@@ -42,7 +42,7 @@ The aim is to design, implement, and analyze a D Latch using Synopsys EDA tools,
 
 
 ## Circuit Diagram
-
+ 
 ### 1. D Latch
 ![image](https://github.com/user-attachments/assets/ddf3603b-bdfd-41f2-8a98-4ad93862fd9f)
 
